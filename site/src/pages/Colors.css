@@ -1,0 +1,54 @@
+.color-section {
+  margin-bottom: 16px;
+}
+
+.color-section__description {
+  font-size: var(--type-body-sm);
+  color: var(--color-rich-black-60);
+  margin-bottom: 24px;
+  margin-top: -16px;
+}
+
+.swatch-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  padding: 16px 20px;
+  background: var(--color-offwhite);
+  margin-bottom: 8px;
+  align-items: center;
+}
+
+.legend__item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--type-caption);
+  color: var(--color-rich-black-60);
+}
+
+/* Re-expose swatch badge styles for the legend */
+.swatch__wcag {
+  font-size: var(--type-caption);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 5px 10px;
+  border-radius: 3px;
+}
+
+.swatch__derived {
+  font-size: var(--type-caption);
+  color: var(--color-rich-black-40);
+}
+
+.swatch__wcag--AAA        { background: var(--color-purple-100); color: var(--color-white); }
+.swatch__wcag--AA         { background: var(--color-purple-10);  color: var(--color-purple-100); }
+.swatch__wcag--large      { background: var(--color-rich-black-10); color: var(--color-rich-black-80); }
+.swatch__wcag--decorative { background: var(--color-offwhite);   color: var(--color-rich-black-50); }

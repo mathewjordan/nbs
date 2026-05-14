@@ -1,0 +1,18 @@
+.coming-soon__box {
+  padding: 48px 0;
+  max-width: 480px;
+}
+
+.coming-soon__label {
+  font-size: var(--type-caption);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-rich-black-40);
+  margin-bottom: 8px;
+}
+
+.coming-soon__box p:last-child {
+  color: var(--color-rich-black-60);
+  font-size: var(--type-body-sm);
+}

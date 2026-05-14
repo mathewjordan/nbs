@@ -1,0 +1,58 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: var(--color-white);
+  color: var(--color-rich-black-80);
+  font: 62.5%/1.7em "Akkurat Pro Regular", Arial, sans-serif;
+  min-height: 100vh;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+  padding: 48px;
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  color: var(--color-purple-100);
+}
+
+h1 { font-size: var(--type-h1);  font-weight: 700; line-height: var(--lh-h1); }
+h2 { font-size: var(--type-h2);  font-weight: 600; line-height: var(--lh-h2); margin-bottom: 24px; margin-top: 56px; }
+h3 { font-size: var(--type-h3);  font-weight: 600; line-height: var(--lh-h3); margin-bottom: 12px; }
+
+p {
+  color: var(--color-rich-black-80);
+  max-width: 72ch;
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+  background: var(--color-offwhite);
+  padding: 0.1em 0.35em;
+  border-radius: 3px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid var(--color-rich-black-10);
+  margin: 48px 0;
+}

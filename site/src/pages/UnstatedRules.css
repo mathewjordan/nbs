@@ -1,0 +1,157 @@
+.unstated-section {
+  margin-bottom: 16px;
+}
+
+.rule-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ── Rule Card ───────────────────────────────── */
+
+.rule-card {
+  overflow: hidden;
+  background: var(--color-white);
+}
+
+.rule-card__header {
+  padding: 24px 28px 20px;
+  border-bottom: 1px solid var(--color-rich-black-10);
+}
+
+.rule-card__title {
+  font-family: var(--font-display);
+  font-size: var(--type-h3);
+  font-weight: 600;
+  color: var(--color-purple-100);
+  margin: 0 0 10px;
+  line-height: var(--lh-h3);
+}
+
+.rule-card__summary {
+  font-family: var(--font-body);
+  font-size: var(--type-body-sm);
+  color: var(--color-rich-black-60);
+  line-height: 1.65;
+  max-width: 72ch;
+  margin: 0;
+}
+
+/* ── Rule Table ──────────────────────────────── */
+
+.rule-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-bottom: 1px solid var(--color-rich-black-10);
+}
+
+.rule-table th {
+  font-family: var(--font-display);
+  font-size: var(--type-caption);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-rich-black-50);
+  padding: 10px 28px;
+  background: var(--color-offwhite);
+  border-bottom: 1px solid var(--color-rich-black-10);
+  text-align: left;
+}
+
+.rule-table td {
+  padding: 13px 28px;
+  font-family: var(--font-body);
+  font-size: var(--type-body-sm);
+  color: var(--color-rich-black-70);
+  border-bottom: 1px solid var(--color-rich-black-10);
+  vertical-align: middle;
+}
+
+.rule-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* ── Rule Badges ─────────────────────────────── */
+
+.rule-badge {
+  font-family: var(--font-display);
+  font-size: var(--type-caption);
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 3px;
+  white-space: nowrap;
+}
+
+.rule-badge--default {
+  background: var(--color-purple-10);
+  color: var(--color-purple-100);
+}
+
+.rule-badge--limited {
+  background: var(--color-rich-black-10);
+  color: var(--color-rich-black-70);
+}
+
+.rule-badge--allowed {
+  background: var(--color-rich-black-10);
+  color: var(--color-rich-black-70);
+}
+
+.rule-badge--never {
+  background: #FDE8E4;
+  color: #7A1F0E;
+}
+
+/* ── Code Block ─────────────────────────────── */
+
+.rule-code {
+  background: var(--color-rich-black-90);
+  padding: 20px 28px;
+  font-family: var(--font-mono);
+  font-size: var(--type-data);
+  line-height: 1.75;
+  color: #CCC4DF;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--color-rich-black-10);
+}
+
+.rule-code code {
+  background: none;
+  padding: 0;
+  font-size: inherit;
+  color: inherit;
+  border-radius: 0;
+  font-family: inherit;
+}
+
+/* ── Rationale ───────────────────────────────── */
+
+.rule-card__rationale {
+  display: flex;
+  gap: 16px;
+  align-items: baseline;
+  padding: 16px 28px;
+  background: var(--color-offwhite);
+}
+
+.rule-card__rationale-label {
+  font-family: var(--font-display);
+  font-size: var(--type-caption);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-rich-black-40);
+  flex-shrink: 0;
+  min-width: 28px;
+}
+
+.rule-card__rationale p {
+  font-family: var(--font-body);
+  font-size: var(--type-data);
+  color: var(--color-rich-black-60);
+  line-height: 1.65;
+  margin: 0;
+  font-style: italic;
+  max-width: 72ch;
+}

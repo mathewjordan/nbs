@@ -1,0 +1,79 @@
+:root {
+  /* Purple Scale */
+  --color-purple-160: #1D0235;
+  --color-purple-150: #260841;
+  --color-purple-140: #30104E;
+  --color-purple-130: #38175A;
+  --color-purple-120: #401F68;
+  --color-purple-110: #482476;
+  --color-purple-100: #4E2A84; /* Northwestern Purple — primary */
+  --color-purple-90:  #5B3B8D;
+  --color-purple-80:  #684C96;
+  --color-purple-70:  #765DA0;
+  --color-purple-60:  #836EAA;
+  --color-purple-50:  #9380B6;
+  --color-purple-40:  #A495C3;
+  --color-purple-30:  #B6ACD1;
+  --color-purple-20:  #CCC4DF;
+  --color-purple-10:  #E4E0EE;
+
+  /* Rich Black / Gray Scale */
+  --color-rich-black-100: #000000; /* print only */
+  --color-rich-black-90:  #1A1817;
+  --color-rich-black-80:  #342F2E; /* primary text */
+  --color-rich-black-70:  #484342;
+  --color-rich-black-60:  #5D5857;
+  --color-rich-black-50:  #716C6B;
+  --color-rich-black-40:  #8A8585;
+  --color-rich-black-30:  #A29F9E;
+  --color-rich-black-20:  #BBB8B8;
+  --color-rich-black-10:  #D8D6D6;
+
+  /* White */
+  --color-white:    #FFFFFF;
+  --color-offwhite: #F0F0F0;
+
+  /* Secondary — Brights */
+  --color-bright-green:       #58B947;
+  --color-bright-aqua:        #7FCECD;
+  --color-bright-blue:        #5091CD;
+  --color-bright-yellow-green:#EDE93B;
+  --color-bright-yellow:      #FFC520;
+  --color-bright-red-orange:  #EF553F;
+
+  /* Typography — Font Families */
+  --font-display: 'Poppins', sans-serif;
+  --font-body: 'Noto Serif', serif;
+  --font-data: "Akkurat Pro Regular", 'IBM Plex Sans', Arial, sans-serif;
+  --font-mono: 'SF Mono', 'Fira Code', monospace;
+
+  /* Type Scale — base: 1rem = 16px */
+  --type-display: 3rem;       /* 48px */
+  --type-h1: 2.25rem;         /* 36px */
+  --type-h2: 1.75rem;         /* 28px */
+  --type-h3: 1.375rem;        /* 22px */
+  --type-body-lg: 1.3125rem;  /* 21px */
+  --type-body: 1.1875rem;     /* 19px */
+  --type-body-sm: 1.0625rem;  /* 17px */
+  --type-caption: 0.75rem;    /* 12px */
+  --type-data: 0.875rem;      /* 14px */
+
+  /* Line Heights */
+  --lh-display: 1.1;
+  --lh-h1: 1.15;
+  --lh-h2: 1.2;
+  --lh-h3: 1.25;
+  --lh-body-lg: 1.7;
+  --lh-body: 1.7;
+  --lh-body-sm: 1.65;
+  --lh-caption: 1.4;
+  --lh-data: 1.5;
+
+  /* Secondary — Darks */
+  --color-dark-green:      #008656;
+  --color-dark-aqua:       #007FA4;
+  --color-dark-blue:       #0D2D6C;
+  --color-dark-yellow:     #D9C826;
+  --color-dark-orange:     #CA7C1B;
+  --color-dark-red-orange: #D85820;
+}
